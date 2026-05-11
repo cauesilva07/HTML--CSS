@@ -1,0 +1,46 @@
+/* RESET DE CONFIGURAÇÕES DO NAVEGADOR */
+* {
+    margin: 3%;
+    padding: 10%;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-image: url("https://takta.com.br/wp-content/uploads/2025/12/54972844977_a51e9fddb3_o-1060x706.jpg");
+    color: rgb(248, 248, 248);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+h1 {
+    text-align: center;
+    margin: 10px;
+    color: black;
+}
+
+p{
+    text-align: center;
+    color: rgb(182, 34, 46);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+a{
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    margin: 20px auto;
+}
+
+button {
+    display: block;
+    padding: 10px 30px;
+    border-radius: 100px;
+    cursor: pointer;
+    margin: 10px auto;
+    background-color: darkred;
+}
