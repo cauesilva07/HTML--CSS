@@ -1,39 +1,49 @@
-/* RESET DE CONFIGURAÇÕES DO NAVEGADOR */
-* {
-    margin: 3%;
-    padding: 10%;
+/* RESET DAS CONFIGURAÇÕES DO NAVEGADOR */
+*{
+    margin:5%;
+    padding: 6%;
     box-sizing: border-box;
-
+}
+h1{
+    text-align:center;
+    margin: 15px;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
 }
 
-body{
-    background-image: url("https://takta.com.br/wp-content/uploads/2025/12/54972844977_a51e9fddb3_o-1060x706.jpg");
-    color: rgb(248, 248, 248);
+h2{
+    font-size: 30px;
+}
+
+
+p{
+    text-align: center;
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+.index{
+    background-color: rgb(253, 253, 253);
+    background-image:url("https://lh6.googleusercontent.com/-UrSt0HnV3n0/T6BI2ATtjkI/AAAAAAAABpE/zpsdahZbEWs/s128/obr_tui");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
 }
-
-
-h1 {
-    text-align: center;
-    margin: 10px;
-    color: black;
+.segunda-pagina{
+    background-color: rgb(253, 253, 253);
+    background-image:url("https://lh6.googleusercontent.com/-UrSt0HnV3n0/T6BI2ATtjkI/AAAAAAAABpE/zpsdahZbEWs/s128/obr_tui");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
 }
-
-p{
-    text-align: center;
-    color: rgb(182, 34, 46);
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
-}
-
-a{
-    display: inline-block;
-    text-align: center;
-    text-decoration: none;
-    color: black;
-    margin: 20px auto;
+.terceira-pagina{
+    background-color: rgb(253, 253, 253);
+    background-image:url("https://lh6.googleusercontent.com/-UrSt0HnV3n0/T6BI2ATtjkI/AAAAAAAABpE/zpsdahZbEWs/s128/obr_tui");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
 }
 
 button {
@@ -42,5 +52,6 @@ button {
     border-radius: 100px;
     cursor: pointer;
     margin: 10px auto;
-    background-color: darkred;
+    background-color: rgb(253, 253, 253);
 }
+
